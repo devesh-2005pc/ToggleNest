@@ -19,13 +19,15 @@ app.use(
       if (!origin) return callback(null, true);
       const allowedOrigins = [
         "http://localhost:5173",
-        "http://localhost:3000",
-        "https://togglenestf2.vercel.app",
+        "https://togglenest.netlify.app",
       ];
+      if (process.env.FRONTEND_URL) {
+        const envOrigins = process.env.FRONTEND_URL.split(",").map(o => o.trim());
+        allowedOrigins.push(...envOrigins);
+      }
       if (
         allowedOrigins.includes(origin) ||
         origin.startsWith("http://localhost:") ||
-        origin.endsWith(".vercel.app") ||
         origin.endsWith(".netlify.app")
       ) {
         return callback(null, true);

@@ -67,7 +67,9 @@ exports.sendInvite = async (req, res) => {
     });
 
     // Invite link points to HTML page route
-    const acceptLink = `${process.env.BACKEND_URL}/api/team/invite/accept/${token}`;
+    const protocol = req.headers["x-forwarded-proto"] || req.protocol || "https";
+    const host = req.get("host");
+    const acceptLink = `${protocol}://${host}/api/team/invite/accept/${token}`;
 
     // Mail content
     const mailOptions = {
