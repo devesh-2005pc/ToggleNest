@@ -1,96 +1,275 @@
-# ToggleNest
+# 🚀 ToggleNest
 
-**ToggleNest** is a collaborative task and workflow management platform that enables teams to plan, organize, 
-and execute projects efficiently.
-It features a clean, Kanban-inspired interface where users can toggle between tasks, assign responsibilities,
-and monitor project progress in real time.
+**ToggleNest** is a modern, full-stack MERN project management and team collaboration platform designed to streamline software development workflows. Inspired by industry-standard productivity tools, it enables teams to efficiently manage projects, organize workspaces, plan sprints, assign tasks, and monitor progress through interactive dashboards and analytics.
 
-Designed for both students and professional teams, ToggleNest simplifies 
-team coordination through intuitive design, progress visualization, and seamless collaboration.
+Built with scalability, security, and user experience in mind, ToggleNest combines a responsive React frontend with a robust Node.js backend to deliver a seamless project management experience for students, developers, startups, and professional teams.
 
 ---
 
-## 🌐 Live Links
-- **Frontend (Netlify):** https://togglenest.netlify.app  
-- **Backend (Railway):** https://togglenest2-production.up.railway.app  
-- **GitHub Repository:** https://github.com/omii88/ToggleNest2.git  
+# 🌐 Live Demo
+
+### 🖥️ Frontend
+
+https://togglenest2latest.vercel.app
+
+### ⚙️ Backend API
+
+https://togglenest-7eya.onrender.com
+
+### 💻 GitHub Repository
+
+https://github.com/devesh-2005pc/ToggleNest
 
 ---
 
-## Table of Contents
-- [Overview](#overview)
-- [Project Goals](#project-goals)
-- [Technical Scope](#technical-scope)
-- [Core Features](#core-features)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Contributors](#contributors)
+# 📖 Table of Contents
+
+* Overview
+* Key Features
+* Technical Scope
+* System Modules
+* Technology Stack
+* Project Structure
+* Installation
+* Usage
+* Future Enhancements
+* Developer
 
 ---
 
-## Overview
-ToggleNest is a **full-stack MERN project management tool** that supports multi-user collaboration.
-Users can create projects, assign tasks, visualize progress using Kanban boards, and track activities in real time.
+# 📌 Overview
+
+ToggleNest is a collaborative productivity platform that simplifies project planning and execution through an intuitive interface and real-time data management.
+
+The application supports secure authentication, workspace organization, Kanban-based task management, sprint planning, team collaboration, analytics dashboards, and role-based workflows—making it suitable for both academic and real-world software development environments.
 
 ---
 
-## Project Goals
-- Develop a MERN-based collaborative project management platform  
-- Enable task creation, assignment, and tracking across projects  
-- Implement Kanban-style drag-and-drop boards  
-- Provide role-based access and activity logging  
-- Design a responsive and user-friendly interface  
+# 🎯 Project Goals
+
+* Build a scalable MERN Stack application following industry practices.
+* Simplify team collaboration and project management.
+* Organize work using dedicated workspaces and projects.
+* Track project progress using Kanban boards and sprint planning.
+* Visualize productivity through interactive dashboards.
+* Implement secure authentication and protected APIs.
+* Deliver a responsive, modern, and user-friendly interface.
 
 ---
 
-## Technical Scope
-- **Frontend:** React.js (**React 19 beta**, Vite)  
-- **Backend:** Node.js, Express.js  
-- **Database:** MongoDB  
-- **Authentication:** JWT-based authentication  
-- **Drag-and-drop:** **Hello Pangea DnD**  
-  - React Beautiful DnD–compatible  
-  - Used due to **React 19 compatibility**  
-  - *React DnD can also be used as an alternative*  
-- **API:** RESTful APIs for users, projects, and tasks  
+# ✨ Key Features
+
+### 🔐 Authentication & Security
+
+* Secure User Registration & Login
+* JWT-based Authentication
+* Protected Routes
+* Password Encryption using Bcrypt
 
 ---
 
-## Core Features
-1. **User Roles & Authentication** – Secure signup/login for team members  
-2. **Project Creation** – Manage multiple projects with descriptions and deadlines  
-3. **Task Board** – Kanban board (To-Do, In Progress, Done)  
-4. **Task Assignment** – Assign users, set priorities, and due dates  
-5. **Progress Dashboard** – Track completion status and pending tasks  
-6. **Activity Log** – Monitor updates and task movements    
+### 📁 Workspace Management
+
+* Create multiple workspaces
+* Organize projects by workspace
+* Switch seamlessly between workspaces
+* Workspace-specific team collaboration
 
 ---
 
+### 📋 Project Management
 
-## Installation
-# Clone the repository
-git clone https://github.com/omii88/ToggleNest2.git
+* Create and manage projects
+* Set project descriptions
+* Track project progress
+* Manage project lifecycle efficiently
 
+---
 
-# Backend setup
-cd backend-->
-npm install-->
+### ✅ Advanced Task Management
+
+* Create, update, and delete tasks
+* Assign tasks to team members
+* Set priorities
+* Add deadlines
+* Track task completion
+* Update task status
+
+---
+
+### 📌 Kanban Board
+
+* Interactive drag-and-drop task management
+* To Do
+* In Progress
+* Completed
+* Real-time workflow visualization
+
+---
+
+### 🚀 Sprint Management
+
+* Create development sprints
+* Assign sprint tasks
+* Track sprint progress
+* Manage sprint lifecycle
+
+---
+
+### 👥 Team Collaboration
+
+* Create teams
+* Invite members
+* Collaborate on projects
+* Assign responsibilities
+* Manage shared workspaces
+
+---
+
+### 📊 Dashboard & Analytics
+
+* Overall Project Statistics
+* Completed Tasks
+* Pending Tasks
+* Active Projects
+* Team Performance Overview
+* Productivity Insights
+* Progress Visualization
+
+---
+
+### 📱 Responsive UI
+
+* Mobile Friendly
+* Tablet Optimized
+* Desktop Responsive
+* Clean Modern Design
+
+---
+
+# 🛠 Technology Stack
+
+## Frontend
+
+* React.js
+* Vite
+* JavaScript
+* CSS3
+* Axios
+* React Router DOM
+
+## Backend
+
+* Node.js
+* Express.js
+* REST APIs
+* JWT Authentication
+* Bcrypt.js
+* Nodemailer
+
+## Database
+
+* MongoDB Atlas
+* Mongoose
+
+## Deployment
+
+* Frontend: Vercel
+* Backend: Render
+
+---
+
+# 📂 Project Structure
+
+```
+ToggleNest
+│
+├── backend
+│   ├── controllers
+│   ├── middleware
+│   ├── models
+│   ├── routes
+│   └── index.js
+│
+└── frontend
+    └── my-app
+        ├── src
+        ├── components
+        ├── pages
+        └── assets
+```
+
+---
+
+# ⚙️ Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/devesh-2005pc/ToggleNest.git
+```
+
+---
+
+## Backend Setup
+
+```bash
+cd backend
+npm install
 npm start
+```
 
+Runs on:
 
-# Frontend setup
-cd ../frontend-->
-npm install-->
+```
+http://localhost:5000
+```
+
+---
+
+## Frontend Setup
+
+```bash
+cd frontend/my-app
+npm install
 npm run dev
+```
+
+Runs on:
+
+```
+http://localhost:5173
+```
+
+---
+
+# 🚀 Usage
+
+1. Register a new account or log in.
+2. Create your workspace.
+3. Build projects within the workspace.
+4. Create development sprints.
+5. Add and assign tasks.
+6. Organize work using the Kanban board.
+7. Monitor progress through the dashboard.
+8. Collaborate with your team members.
+9. Track productivity using analytics.
+
+---
+
+# 🚀 Future Enhancements
+
+* Real-time Notifications
+* Team Chat
+* Calendar Integration
+* File Attachments
+* AI Task Suggestions
+* Email Notifications
+* Dark & Light Theme
+* Activity Timeline
+* Advanced Reporting
+
+---
 
 
----Frontend runs on: http://localhost:5173 (Vite default)
----Backend runs on: http://localhost:5000
-
-
-Usage
---Open the frontend (local or live link)
--->Sign up or log in
--->Create a project
--->Add and assign tasks
--->Drag tasks across the Kanban board to update progress
+⭐ If you found this project useful, consider giving it a **Star** on GitHub!
