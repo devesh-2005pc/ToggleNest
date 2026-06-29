@@ -20,6 +20,7 @@ app.use(
       const allowedOrigins = [
         "http://localhost:5173",
         "https://togglenest.netlify.app",
+        "https://togglenest2latest.vercel.app",
       ];
       if (process.env.FRONTEND_URL) {
         const envOrigins = process.env.FRONTEND_URL.split(",").map(o => o.trim());
